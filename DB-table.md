@@ -31,7 +31,10 @@
 | desc   | text    | not null     |
 | image   | text    | not null     |
 
+
+
 ### followerTable
+> 생성할 때 양방향 생성
 
 | Attribute| DataType| constraint |
 | -------   |  ------- |  --------- |
@@ -113,6 +116,7 @@
 
 ### groupQuestionCandidateTable
 
+> 사전에 작업해두는 후보군
 
 | Attribute| DataType| constraint |
 | -------   |  ------- |  --------- |
@@ -122,26 +126,8 @@
 | question | text    |     |
 
 
-### groupQuestionQuotationTable
-
-| Attribute| DataType| constraint |
-| -------   |  ------- |  --------- |
-| questionID | int    | primary key, foreign key    |
-| userID | int    | primary key, foreign key    |
-| bookID | int    | foreign key    |
-| quotation | text    |     |
-
-### recommendBookTable
-
-| Attribute| DataType| constraint |
-| -------   |  ------- |  --------- |
-| questionID | int    | primary key, foreign key    |
-| userID | int    | primary key, foreign key    |
-| bookID | int    | primary key, foreign key    |
-
-
-### groupQuestionHistoryTable
-
+### groupQuestionTable
+> 최종 선정된 질문
 
 | Attribute| DataType| constraint |
 | -------   |  ------- |  --------- |
@@ -151,12 +137,26 @@
 | question | text    |     |
 | timestamp | timestamp    |     |
 
+### groupQuestionQuotationTable
 
-### recommendBookHistoryTable
+
 
 | Attribute| DataType| constraint |
 | -------   |  ------- |  --------- |
-| questionHistoryID | int    | primary key, foreign key    |
+| questionID | int    | primary key, foreign key    |
+| userID | int    | primary key, foreign key    |
+| bookID | int    | foreign key    |
+| quotation | text    |     |
+
+
+
+
+
+### questionRecommendBookTable
+
+| Attribute| DataType| constraint |
+| -------   |  ------- |  --------- |
+| questionID | int    | primary key, foreign key    |
 | userID | int    | primary key, foreign key    |
 | bookID | int    | primary key, foreign key    |
 
