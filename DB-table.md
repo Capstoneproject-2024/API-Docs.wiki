@@ -35,8 +35,8 @@
 
 | Attribute| DataType| constraint |
 | -------   |  ------- |  --------- |
-| userID1   | int    | primary key, foreign key     |
-| userID2   | int    | primary key, foreign key     |
+| followerID   | int    | primary key, foreign key     |
+| followeeID   | int    | primary key, foreign key     |
 
 ### followerRequestTable
 
@@ -150,6 +150,26 @@
 | vocabularyID | int    | foreign key, nullable    |
 | question | text    |     |
 | timestamp | timestamp    |     |
+
+
+### recommandBookHistoryTable
+
+| Attribute| DataType| constraint |
+| -------   |  ------- |  --------- |
+| questionHistoryID | int    | primary key, foreign key    |
+| userID | int    | primary key, foreign key    |
+| bookID | int    | primary key, foreign key    |
+
+
+### reviewRecommandBookTable
+
+| Attribute| DataType| constraint |
+| -------   |  ------- |  --------- |
+| reviewBookID | int    | primary key, foreign key    |
+| userID | int    | primary key, foreign key    |
+| recommandBookID | int    | primary key, foreign key    |
+
+
 
 
 
