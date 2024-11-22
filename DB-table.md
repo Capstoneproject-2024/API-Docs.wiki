@@ -111,7 +111,7 @@
 | ID   | int    | primary key    |
 | vocabulary   | varchar    |     |
 
-### groupQuestioncandidateTable
+### groupQuestionCandidateTable
 
 
 | Attribute| DataType| constraint |
@@ -131,7 +131,7 @@
 | bookID | int    | foreign key    |
 | quotation | text    |     |
 
-### recommandBookTable
+### recommendBookTable
 
 | Attribute| DataType| constraint |
 | -------   |  ------- |  --------- |
@@ -152,7 +152,7 @@
 | timestamp | timestamp    |     |
 
 
-### recommandBookHistoryTable
+### recommendBookHistoryTable
 
 | Attribute| DataType| constraint |
 | -------   |  ------- |  --------- |
@@ -161,13 +161,13 @@
 | bookID | int    | primary key, foreign key    |
 
 
-### reviewRecommandBookTable
+### reviewRecommendBookTable
 
 | Attribute| DataType| constraint |
 | -------   |  ------- |  --------- |
 | reviewBookID | int    | primary key, foreign key    |
 | userID | int    | primary key, foreign key    |
-| recommandBookID | int    | primary key, foreign key    |
+| recommendBookID | int    | primary key, foreign key    |
 
 
 
