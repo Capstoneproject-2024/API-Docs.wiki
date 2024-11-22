@@ -30,6 +30,7 @@
 | year   | varchar(4)    | not null     |
 | description   | text    | not null     |
 | image   | text    | not null     |
+| ISBN| varchar    | not null     |
 
 
 
