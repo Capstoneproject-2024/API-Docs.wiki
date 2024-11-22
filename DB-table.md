@@ -28,7 +28,7 @@
 | author   | varchar    | not null     |
 | publisher   | varchar    | not null     |
 | year   | varchar(4)    | not null     |
-| desc   | text    | not null     |
+| description   | text    | not null     |
 | image   | text    | not null     |
 
 
