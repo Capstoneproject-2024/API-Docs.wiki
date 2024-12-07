@@ -115,17 +115,6 @@
 | ID   | int    | primary key    |
 | vocabulary   | varchar    |     |
 
-### groupQuestionCandidateTable
-
-> 사전에 작업해두는 후보군
-
-| Attribute| DataType| constraint |
-| -------   |  ------- |  --------- |
-| ID | int    | primary key    |
-| groupID | int    | foreign key    |
-| vocabularyID | int    | foreign key, nullable    |
-| question | text    |     |
-
 
 ### groupQuestionTable
 > 최종 선정된 질문
